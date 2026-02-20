@@ -1,0 +1,66 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Background */
+body {
+  background: #0f172a;
+  color: white;
+}
+
+/* Center container */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Wallet card */
+.wallet-card {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 16px;
+  width: 450px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Title */
+.wallet-card h1 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Button */
+.wallet-button {
+  width: 100%;
+  padding: 12px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.wallet-button:hover {
+  background: #2563eb;
+}
+
+/* Info box */
+.wallet-info {
+  margin-top: 20px;
+  background: #0f172a;
+  padding: 15px;
+  border-radius: 10px;
+  word-break: break-all;
+}
+
+.wallet-info p {
+  margin-bottom: 10px;
+}
